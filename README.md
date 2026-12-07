@@ -4,6 +4,12 @@ A machine learning project that predicts company **Revenue** from operational sp
 
 ---
 
+## Certification
+
+- **Great Learning Project Certificate:** [Verify Certificate](https://www.mygreatlearning.com/project-certificate/PC-5524F2532452B035) (`PC-5524F2532452B035`)
+
+---
+
 ## Overview
 
 The pipeline loads company financial and operational records from `788438_data.csv`, preprocesses numerical and categorical features without data leakage, trains an Ordinary Least Squares (OLS) Linear Regression model, evaluates it on a held-out test split, and runs a sample revenue prediction.
