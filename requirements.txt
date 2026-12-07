@@ -1,0 +1,17 @@
+# basic requirements
+# uv add -r requirements.txt
+# Data handling
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Classical Machine Learning
+scikit-learn
+
+# 
+ipykernel
+scipy
+
